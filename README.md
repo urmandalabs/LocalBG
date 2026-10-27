@@ -5,7 +5,8 @@ Offline background removal for images, videos, and GIFs. Runs entirely on your m
 **[Download](https://localbg.app/download) · [Website](https://localbg.app) · [Pricing](https://localbg.app/pricing)**
 
 ---
-<img width="1500" height="1027" alt="Schermafbeelding 2026-10-14 232555" src="https://github.com/user-attachments/assets/e3ea3076-1255-4e4e-b3c4-903ecfe87572" />
+<img width="1016" height="808" alt="Schermafbeelding 2026-10-14 232555" src="https://github.com/user-attachments/assets/343521dd-aa28-4985-a88d-89ea2a8808c1" />
+
 
 ## What it does
 
