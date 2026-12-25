@@ -6,7 +6,12 @@ Offline background removal for images, videos, and GIFs. Runs entirely on your m
 
 ---
 
-<img width="1010" height="800" alt="LocalBG 1 2 0 startupscreen" src="https://github.com/user-attachments/assets/49491053-baf5-4e93-9204-54abd40486f5" />
+
+
+https://github.com/user-attachments/assets/022c3f7c-fe28-4de1-a4b6-497d3a10c849
+
+
+
 
 
 ## What it does
